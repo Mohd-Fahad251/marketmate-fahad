@@ -17,7 +17,10 @@
     <div class="topbar-inner">
       <a class="brand" href="index.html">MarketMate <span>AI</span></a>
       <span id="aiBadge" class="badge" title="AI status">AI…</span>
-      <nav class="nav" aria-label="Main">
+      <button class="menu-toggle" type="button" aria-label="Open navigation menu" aria-controls="mainNav" aria-expanded="false">
+        <span></span><span></span><span></span>
+      </button>
+      <nav class="nav" id="mainNav" aria-label="Main">
         <a href="index.html">Home</a>
         <a href="profile.html">Profile</a>
         <a href="products.html">Products</a>
@@ -54,6 +57,7 @@
   <!-- Animation library (GSAP 3.12 + ScrollTrigger) -->
   <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/gsap.min.js"></script>
   <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/ScrollTrigger.min.js"></script>
+  <script src="scripts/navigation.js" defer></script>
   <!-- This page's JavaScript (ES module) -->
   <script type="module" src="scripts/segments.js"></script>
 </body>
