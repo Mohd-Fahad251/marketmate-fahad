@@ -1,0 +1,12 @@
+[
+  {
+    "id": 1,
+    "name": "Maple & Co. Café",
+    "type": "Café",
+    "location": "Koregaon Park, Pune, India",
+    "email": "hello@maplecafe.example",
+    "phone": "+91 98765 43210",
+    "description": "A cosy neighbourhood café serving single-origin coffee, cold brews and fresh-baked pastries every day.",
+    "targetAudience": "Young professionals and college students aged 20-35 who love good coffee and cosy spaces"
+  }
+]

@@ -1,0 +1,15 @@
+/* analytics.css - dashboard */
+.kpi-label { color: var(--muted); font-size: 0.9rem; margin-bottom: 0.25rem; }
+.kpi-value { font-family: var(--font-head); font-size: clamp(1.8rem, 3.2vw, 2.4rem); font-weight: 800; margin: 0; line-height: 1.1; }
+.kpi:nth-child(1) .kpi-value { color: #c4b5fd; }
+.kpi:nth-child(2) .kpi-value { color: #5eead4; }
+.kpi:nth-child(3) .kpi-value { color: #fff; }
+.kpi:nth-child(4) .kpi-value { color: #a5f3fc; }
+.chart-card { margin-top: 1.25rem; }
+.chart-box { position: relative; height: 340px; }
+.suggestions { display: grid; gap: 1rem; margin-top: 1rem; }
+.suggestion { display: flex; gap: 1rem; align-items: flex-start; }
+.suggestion .impact { margin-left: auto; }
+.suggestion p { color: var(--muted); margin: 0.25rem 0 0; font-size: 0.95rem; }
+.row-head { display: flex; justify-content: space-between; align-items: center; gap: 1rem; flex-wrap: wrap; margin: 2.5rem 0 0; }
+@media (max-width: 640px) { .chart-box { height: 260px; } .suggestion { flex-direction: column; } .suggestion .impact { margin-left: 0; } }

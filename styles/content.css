@@ -1,0 +1,8 @@
+/* content.css - caption generator */
+.content-layout { display: grid; grid-template-columns: 360px 1fr; gap: 1.5rem; align-items: start; }
+.captions { display: grid; gap: 1rem; }
+.caption-card { white-space: pre-wrap; }
+.caption-card .caption-text { margin-bottom: 0.5rem; }
+.caption-head { display: flex; justify-content: space-between; align-items: center; margin-bottom: 0.75rem; }
+.hashtags { color: var(--teal); font-size: 0.92rem; margin-bottom: 0.75rem; }
+@media (max-width: 860px) { .content-layout { grid-template-columns: 1fr; } }

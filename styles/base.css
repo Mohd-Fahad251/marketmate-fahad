@@ -1,0 +1,154 @@
+/* ==========================================================
+   base.css - shared styles for every page of MarketMate AI
+   Sections: 1 Tokens | 2 Reset | 3 Top bar | 4 Layout | 5 Cards
+             6 Forms | 7 Buttons | 8 Small parts | 9 Responsive
+   ========================================================== */
+
+/* 1. Design tokens (change colours here) */
+:root {
+  --bg: #0b0a14;
+  --surface: rgba(255, 255, 255, 0.045);
+  --surface-strong: rgba(255, 255, 255, 0.08);
+  --border: rgba(255, 255, 255, 0.1);
+  --text: #efedf8;
+  --muted: #a09db8;
+  --purple: #8b5cf6;
+  --teal: #2dd4bf;
+  --danger: #fb7185;
+  --gradient: linear-gradient(135deg, var(--purple), var(--teal));
+  --radius: 20px;
+  --radius-sm: 12px;
+  --font-head: 'Bricolage Grotesque', 'Segoe UI', system-ui, sans-serif;
+  --font-body: 'DM Sans', 'Segoe UI', system-ui, sans-serif;
+}
+
+/* 2. Reset */
+*, *::before, *::after { box-sizing: border-box; }
+html { scroll-behavior: smooth; }
+body {
+  margin: 0; min-height: 100vh;
+  font-family: var(--font-body); color: var(--text); line-height: 1.6;
+  background-color: var(--bg);
+  /* two soft colour glows behind everything */
+  background-image:
+    radial-gradient(900px 520px at 8% -10%, rgba(139, 92, 246, 0.24), transparent 60%),
+    radial-gradient(800px 520px at 100% 0%, rgba(45, 212, 191, 0.14), transparent 60%);
+  background-attachment: fixed;
+}
+h1, h2, h3 { font-family: var(--font-head); line-height: 1.15; margin: 0 0 0.5rem; letter-spacing: -0.02em; }
+p { margin: 0 0 1rem; }
+a { color: var(--teal); }
+[hidden] { display: none !important; }
+:focus-visible { outline: 2px solid var(--teal); outline-offset: 3px; }
+
+/* 3. Glassy sticky top bar */
+.topbar {
+  position: sticky; top: 0; z-index: 50;
+  background: rgba(11, 10, 20, 0.6);
+  backdrop-filter: blur(16px); -webkit-backdrop-filter: blur(16px);
+  border-bottom: 1px solid var(--border);
+}
+.topbar-inner {
+  max-width: 1120px; margin: 0 auto; padding: 0.7rem 1.25rem;
+  display: flex; align-items: center; gap: 1rem;
+}
+.brand { font-family: var(--font-head); font-weight: 800; font-size: 1.15rem; color: var(--text); text-decoration: none; white-space: nowrap; }
+.brand span { background: var(--gradient); -webkit-background-clip: text; background-clip: text; color: transparent; }
+.nav { display: flex; gap: 0.2rem; margin-left: auto; overflow-x: auto; scrollbar-width: none; }
+.nav::-webkit-scrollbar { display: none; }
+.nav a {
+  color: var(--muted); text-decoration: none; font-size: 0.92rem; font-weight: 500;
+  padding: 0.4rem 0.8rem; border-radius: 999px; white-space: nowrap; transition: color 0.2s, background 0.2s;
+}
+.nav a:hover { color: var(--text); background: var(--surface); }
+.nav a.active { color: #fff; background: rgba(139, 92, 246, 0.25); }
+
+/* 4. Layout */
+.container { max-width: 1120px; margin: 0 auto; padding: 2.5rem 1.25rem 4rem; }
+.page-header { margin-bottom: 2rem; max-width: 640px; }
+.page-title { font-size: clamp(1.9rem, 4vw, 2.7rem); }
+.page-sub { color: var(--muted); font-size: 1.05rem; }
+.grid { display: grid; gap: 1.25rem; }
+.grid-2 { grid-template-columns: repeat(2, 1fr); }
+.grid-3 { grid-template-columns: repeat(3, 1fr); }
+.grid-4 { grid-template-columns: repeat(4, 1fr); }
+.footer { text-align: center; color: var(--muted); font-size: 0.85rem; padding: 2rem 1rem; border-top: 1px solid var(--border); }
+
+/* 5. Cards */
+.card {
+  background: var(--surface); border: 1px solid var(--border);
+  border-radius: var(--radius); padding: 1.5rem;
+}
+.card h3 { font-size: 1.15rem; }
+.muted { color: var(--muted); }
+
+/* 6. Forms */
+.form { display: grid; gap: 1rem; }
+.form-row { display: grid; grid-template-columns: repeat(2, 1fr); gap: 1rem; }
+.field label { display: block; font-size: 0.88rem; font-weight: 500; margin-bottom: 0.35rem; color: var(--muted); }
+.field input, .field select, .field textarea {
+  width: 100%; font: inherit; color: var(--text);
+  background: rgba(0, 0, 0, 0.3); border: 1px solid var(--border);
+  border-radius: var(--radius-sm); padding: 0.7rem 0.9rem;
+  transition: border-color 0.2s, box-shadow 0.2s;
+}
+.field select option { background: #17152a; color: var(--text); }
+.field textarea { min-height: 96px; resize: vertical; }
+.field input:focus, .field select:focus, .field textarea:focus {
+  outline: none; border-color: var(--purple); box-shadow: 0 0 0 3px rgba(139, 92, 246, 0.25);
+}
+
+/* 7. Buttons */
+.btn {
+  display: inline-flex; align-items: center; justify-content: center; gap: 0.5rem;
+  font: inherit; font-weight: 600; color: #08070f; text-decoration: none; cursor: pointer;
+  background: var(--gradient); border: 0; border-radius: 999px; padding: 0.75rem 1.5rem;
+  transition: transform 0.15s, box-shadow 0.2s, opacity 0.2s;
+}
+.btn:hover { transform: translateY(-1px); box-shadow: 0 8px 24px rgba(139, 92, 246, 0.35); }
+.btn:disabled { opacity: 0.6; cursor: wait; transform: none; box-shadow: none; }
+.btn.ghost { background: transparent; color: var(--text); border: 1px solid var(--border); }
+.btn.ghost:hover { background: var(--surface-strong); box-shadow: none; }
+.btn.small { padding: 0.45rem 1rem; font-size: 0.88rem; }
+
+/* 8. Small parts */
+.badge {
+  display: inline-block; font-size: 0.78rem; font-weight: 600; padding: 0.2rem 0.65rem;
+  border-radius: 999px; background: var(--surface-strong); color: var(--muted); border: 1px solid var(--border);
+  white-space: nowrap;
+}
+.badge.live { color: var(--teal); border-color: rgba(45, 212, 191, 0.4); }
+.badge.mock { color: #fbbf24; border-color: rgba(251, 191, 36, 0.4); }
+.chips { display: flex; flex-wrap: wrap; gap: 0.4rem; margin-top: 0.5rem; }
+.chip { font-size: 0.82rem; padding: 0.2rem 0.65rem; border-radius: 999px; background: rgba(139, 92, 246, 0.16); color: #d8ccff; }
+.empty { text-align: center; color: var(--muted); padding: 2rem 1rem; border: 1px dashed var(--border); border-radius: var(--radius); }
+.spinner {
+  width: 1em; height: 1em; border-radius: 50%;
+  border: 2px solid rgba(8, 7, 15, 0.3); border-top-color: #08070f; animation: spin 0.7s linear infinite;
+}
+@keyframes spin { to { transform: rotate(360deg); } }
+.toast {
+  position: fixed; left: 50%; bottom: 1.5rem; transform: translateX(-50%); z-index: 100;
+  background: #1c1a30; border: 1px solid var(--border); border-radius: 999px;
+  padding: 0.7rem 1.4rem; box-shadow: 0 10px 40px rgba(0, 0, 0, 0.5); max-width: 90vw;
+}
+.toast.error { border-color: var(--danger); color: #ffd5db; }
+.toast.ok { border-color: var(--teal); }
+
+/* 9. Responsive: cards stack on small screens */
+@media (max-width: 900px) {
+  .grid-3, .grid-4 { grid-template-columns: repeat(2, 1fr); }
+}
+@media (max-width: 640px) {
+  .grid-2, .grid-3, .grid-4, .form-row { grid-template-columns: 1fr; }
+  .topbar-inner { flex-wrap: wrap; gap: 0.4rem; }
+  .nav { order: 3; width: 100%; margin-left: 0; }
+  .brand { margin-right: auto; }
+  .container { padding-top: 1.75rem; }
+}
+
+/* Respect "reduce motion" in the operating system */
+@media (prefers-reduced-motion: reduce) {
+  html { scroll-behavior: auto; }
+  *, *::before, *::after { animation: none !important; transition: none !important; }
+}

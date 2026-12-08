@@ -1,0 +1,4 @@
+[
+  { "id": 1, "name": "Cold Brew Bottle", "category": "Beverage", "price": 180, "description": "300 ml slow-steeped cold brew, ready to drink, with a smooth chocolatey finish." },
+  { "id": 2, "name": "Almond Croissant", "category": "Bakery", "price": 140, "description": "Buttery, flaky croissant filled with almond cream and topped with toasted almonds." }
+]

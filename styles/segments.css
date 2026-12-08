@@ -1,0 +1,8 @@
+/* segments.css - customer segments and offers */
+.section-head { display: flex; justify-content: space-between; align-items: center; gap: 1rem; flex-wrap: wrap; margin: 2.5rem 0 1rem; }
+.section-head:first-of-type { margin-top: 0; }
+.reach { font-family: var(--font-head); font-size: 2rem; font-weight: 800; background: var(--gradient); -webkit-background-clip: text; background-clip: text; color: transparent; }
+.segment-card .reach-label { color: var(--muted); font-size: 0.85rem; margin: 0; }
+.offer-card { border-left: 3px solid var(--teal); }
+.offer-card .why { color: var(--muted); font-size: 0.93rem; margin: 0; }
+.offer-card .why strong { color: var(--text); }

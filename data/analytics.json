@@ -1,0 +1,10 @@
+{
+  "kpis": { "totalReach": 48600, "conversionRate": 2.18, "revenue": 199500, "activeCampaigns": 2 },
+  "monthly": [
+    { "month": "Jul", "reach": 6200,  "conversions": 118, "revenue": 21400 },
+    { "month": "Aug", "reach": 7800,  "conversions": 151, "revenue": 27900 },
+    { "month": "Sep", "reach": 9400,  "conversions": 197, "revenue": 36100 },
+    { "month": "Oct", "reach": 11800, "conversions": 276, "revenue": 52300 },
+    { "month": "Nov", "reach": 13400, "conversions": 318, "revenue": 61800 }
+  ]
+}

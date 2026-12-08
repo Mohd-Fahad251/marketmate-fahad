@@ -1,0 +1,16 @@
+[
+  {
+    "id": 1, "name": "Monsoon Cold Brew Splash", "platform": "Instagram", "product": "Cold Brew Bottle",
+    "audience": "College students and young professionals", "budget": "₹3,000",
+    "description": "Reels showing cold brew on rainy Pune evenings with a 'buy 2, save ₹30' offer.",
+    "status": "active", "createdAt": "2026-09-05T10:00:00.000Z",
+    "results": { "reach": 21400, "clicks": 1620, "conversions": 412, "revenue": 74160 }
+  },
+  {
+    "id": 2, "name": "Weekend Croissant Brunch", "platform": "Facebook", "product": "Almond Croissant",
+    "audience": "Families and weekend brunch lovers", "budget": "₹2,000",
+    "description": "Weekend brunch post with a free coffee refill for anyone who orders an Almond Croissant.",
+    "status": "active", "createdAt": "2026-10-12T10:00:00.000Z",
+    "results": { "reach": 14800, "clicks": 980, "conversions": 265, "revenue": 37100 }
+  }
+]

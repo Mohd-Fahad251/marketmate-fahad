@@ -1,0 +1,8 @@
+/* products.css - products page */
+.products-layout { display: grid; grid-template-columns: 380px 1fr; gap: 1.5rem; align-items: start; }
+.product-list { display: grid; gap: 1rem; }
+.product-item { display: flex; justify-content: space-between; gap: 1rem; }
+.product-item h3 { margin-bottom: 0.25rem; }
+.product-item p { color: var(--muted); font-size: 0.93rem; margin: 0.5rem 0 0; }
+.price { font-family: var(--font-head); font-size: 1.4rem; font-weight: 800; white-space: nowrap; background: var(--gradient); -webkit-background-clip: text; background-clip: text; color: transparent; }
+@media (max-width: 860px) { .products-layout { grid-template-columns: 1fr; } }
